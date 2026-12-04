@@ -1,0 +1,43 @@
+
+# Git
+.git/
+.gitignore
+
+# IntelliJ IDEA
+.idea/
+*.iml
+.run/
+
+# Maven build output
+target/
+
+# Logs
+*.log
+logs/
+
+# Environment variables
+.env
+.env.*
+
+# Secrets
+secrets/
+credentials/
+credentials.json
+service-account.json
+*.pem
+*.key
+
+# Local configuration
+**/application-local.properties
+**/application-secrets.properties
+
+# Documents and backups
+uploads/
+documents/
+backups/
+*.dump
+*.backup
+
+# Operating system
+.DS_Store
+Thumbs.db
