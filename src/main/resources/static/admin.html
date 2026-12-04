@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1">
+        <title>SmartTrip | ניהול</title>
+        <link rel="stylesheet" href="/css/smarttrip.css">
+        <script defer src="/js/admin.js">
+        </script>
+    </head>
+    <body>
+        <aside>
+            <div class="brand">SmartTrip</div>
+            <p id="identity">
+            </p>
+            <nav id="nav" hidden>
+                <button data-view="dashboard">לוח בקרה</button>
+                <button data-view="schools">בתי ספר</button>
+                <button data-view="licenses">רישיונות</button>
+                <button data-view="users">משתמשים</button>
+                <button data-view="account">החשבון שלי</button>
+            </nav>
+            <button id="logout">התנתקות</button>
+        </aside>
+        <main class="workspace">
+            <h1 id="heading">טוען מערכת</h1>
+            <p id="message" role="alert">
+            </p>
+            <section id="content">
+            </section>
+        </main>
+        <dialog id="editor">
+            <form id="editform">
+                <h2 id="editTitle">
+                </h2>
+                <div id="fields" class="fields">
+                </div>
+                <p id="editError" role="alert">
+                </p>
+                <button id="save">שמירה</button>
+                <button type="button" id="close" class="secondary">ביטול</button>
+            </form>
+        </dialog>
+    </body>
+</html>

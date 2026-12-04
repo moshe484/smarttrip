@@ -1,0 +1,102 @@
+
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>SmartTrip | כניסה</title>
+
+    <!-- קובץ עיצוב -->
+    <link rel="stylesheet" href="./css/smarttrip.css">
+
+    <!-- קובץ JavaScript -->
+    <script defer src="./js/login.js"></script>
+</head>
+
+<body class="login">
+
+<!-- ========================================
+     חלון התחברות ראשי
+========================================= -->
+<main class="panel loginbox">
+
+    <!-- שם המערכת -->
+    <div class="brand">
+        SmartTrip
+    </div>
+
+    <!-- תיאור המערכת -->
+    <p>
+        ניהול חכם של טיולים ואירועים
+    </p>
+
+    <!-- כותרת מסך ההתחברות -->
+    <h1>
+        ברוכים הבאים
+    </h1>
+
+    <!-- הודעות מערכת ושגיאות התחברות -->
+    <p id="message" role="alert"></p>
+
+
+    <!-- ========================================
+         טופס התחברות למערכת
+    ========================================= -->
+    <form id="login"
+          action="/login"
+          method="post">
+
+        <!-- שדה שם משתמש -->
+        <label>
+            שם משתמש
+
+            <input type="text"
+                   name="username"
+                   autocomplete="username"
+                   required>
+        </label>
+
+
+        <!-- שדה סיסמה -->
+        <label>
+            סיסמה
+
+            <input id="password"
+                   name="password"
+                   type="password"
+                   autocomplete="current-password"
+                   required>
+        </label>
+
+
+        <!-- הצגת והסתרת סיסמה -->
+        <label class="inline">
+
+            <input type="checkbox"
+                   id="show">
+
+            הצגת סיסמה
+
+        </label>
+
+
+        <!-- כפתור כניסה למערכת -->
+        <button id="submit"
+                type="submit"
+                disabled>
+
+            כניסה למערכת
+
+        </button>
+
+    </form>
+
+</main>
+
+</body>
+
+</html>
